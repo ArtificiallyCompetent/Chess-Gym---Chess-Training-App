@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#112524">
+<title>Chess Gym</title>
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./assets/icon-192.png">
+<link rel="apple-touch-icon" href="./assets/icon-192.png">
+<script defer src="./gym.js"></script>
+<style>
+:root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#102423;color:#fff1d5;--muted:#b9c7c2;--edge:#42615a;--green:#195734}
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;background:radial-gradient(ellipse at top,#1b3734,#0d1d1c 75%)}
+main{width:min(100%,460px);margin:auto;min-height:100dvh;padding:max(12px,env(safe-area-inset-top)) 14px max(12px,env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:clamp(8px,1.6dvh,14px);justify-content:center}
+header{text-align:center}h1{font-size:clamp(36px,10.5vw,51px);font-weight:950;letter-spacing:-.045em;line-height:1.04;margin:0;text-shadow:0 3px 12px #081616}header p{font-size:clamp(12px,3.6vw,16px);font-style:italic;font-weight:650;margin:5px 0 0;color:#f3eddf}
+.hero{width:100%;height:clamp(148px,32dvh,285px);object-fit:cover;object-position:center 27%;border-radius:16px;display:block;border:1px solid #596b73}
+.profile{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px}.profile>span{white-space:nowrap;margin-right:2px}.profile button{flex:1;border-radius:999px;height:40px;background:#142927;border:1px solid #57726b;color:#f1f6f3;font-weight:750;font-size:15px}.profile button[aria-pressed=true]{background:#205d3b;border:2px solid #67ce89;color:#fff}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{min-height:clamp(75px,12dvh,104px);padding:12px 10px;border-radius:14px;display:flex;align-items:center;gap:9px;color:#fff1d5;text-decoration:none;border:1px solid #35724b;background:linear-gradient(145deg,#226743,#11432d);box-shadow:0 3px 9px #071a1544}
+.tile .piece{font-size:clamp(30px,9vw,42px);line-height:1;min-width:34px;text-align:center;font-family:Georgia,serif}.tile strong{font-size:clamp(16px,4.9vw,22px);line-height:1.1;display:block}.tile small{color:#dcdfd2;font-size:clamp(10px,3vw,12px);display:block;margin-top:5px;line-height:1.15}.tile.unavailable{background:linear-gradient(140deg,#394344,#2a3436);border-color:#526060;color:#abb8b6;box-shadow:none}.tile.unavailable small{color:#aab5b1;font-style:italic}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tools button,.dialog button,.dialog a{font:700 15px system-ui;border:1px solid #56756b;background:#213d39;color:#fff3d9;border-radius:11px;min-height:46px;padding:8px 12px;text-decoration:none;text-align:center;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+button{cursor:pointer;font:inherit;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #a1eeb5;outline-offset:2px}
+dialog{background:#182e2b;color:#fff1d5;border:1px solid #56756b;border-radius:18px;width:min(90%,420px);padding:20px;max-height:90dvh;overflow:auto}dialog::backdrop{background:#0009}dialog h2{margin:0 0 12px}dialog p{color:#d3dfda;line-height:1.5}dialog .stat{background:#213e38;border:1px solid #406154;border-radius:12px;padding:12px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:6px}.dialog-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}#install{display:none}#offlineStatus{font-size:12px;color:#b9c7c2;margin:8px 0}
+@media(max-height:690px){main{gap:8px;justify-content:flex-start}.hero{height:clamp(125px,29dvh,210px)}.tile{min-height:72px;padding:8px}.tools button{min-height:40px}.profile button{height:34px}h1{font-size:36px}}
+@media(min-width:600px){main{max-width:460px}}
+</style>
+</head>
+<body><main>
+<header><h1>CHESS GYM</h1><p>Train your chess. Strengthen your game.</p></header>
+<img class="hero" src="./assets/pawn-workout.webp" alt="A cheerful pawn bench-pressing two rook weights">
+<div class="profile" role="group" aria-label="Training profile"><span>Training as</span><button id="dad" aria-pressed="true">✓ Dad</button><button id="james" aria-pressed="false">James</button></div>
+<nav class="tiles" aria-label="Training modes">
+<a class="tile" href="./openings.html"><span class="piece" aria-hidden="true">♞</span><span><strong>Openings</strong><small>Repertoire trainer</small></span></a>
+<a class="tile" href="./mates.html"><span class="piece" aria-hidden="true">♛</span><span><strong>Mates</strong><small>Checkmate patterns</small></span></a>
+<div class="tile unavailable" aria-disabled="true"><span class="piece" aria-hidden="true">◎</span><span><strong>Tactics</strong><small>Coming soon</small></span></div>
+<div class="tile unavailable" aria-disabled="true"><span class="piece" aria-hidden="true">♜</span><span><strong>Endgames</strong><small>Coming soon</small></span></div>
+</nav>
+<div class="tools"><button id="progress">▥ Progress</button><button id="settings">⚙ Settings</button></div>
+</main>
+<dialog class="dialog" id="progressDialog"><h2 id="progressHeading"></h2><div class="stat"><span>White repertoire covered</span><strong id="whiteProgress"></strong></div><div class="stat"><span>Black repertoire covered</span><strong id="blackProgress"></strong></div><div class="stat"><span>Current checkmate session</span><strong id="mateProgress"></strong></div><div class="dialog-actions"><button data-close>Close</button><a href="./openings.html">Open training</a></div></dialog>
+<dialog class="dialog" id="settingsDialog"><h2>Settings</h2><p>Opening progress and checkmate sessions are saved separately for Dad and James on this device.</p><p>To transfer existing opening progress or make a backup, use the original trainer’s backup and restore controls.</p><a href="./openings.html#gym-backup">Opening progress backup / restore</a><p id="offlineStatus" role="status"></p><div class="dialog-actions"><button id="install">Install Chess Gym</button><button data-close>Close</button></div><p style="font-size:12px;margin-bottom:0">Chess Gym v1.0</p></dialog>
+<script>
+const k='whiteOpeningActiveProfileV1';
+const get=(key)=>{try{return localStorage.getItem(key)}catch{return null}};
+const read=(key)=>{try{return JSON.parse(get(key))}catch{return null}};
+function profile(){return get(k)==='James'?'James':'Dad'}
+function select(name){try{localStorage.setItem(k,name)}catch{};render()}
+function render(){for(const [id,name] of [['dad','Dad'],['james','James']]){const b=document.getElementById(id),on=profile()===name;b.textContent=(on?'✓ ':'')+name;b.setAttribute('aria-pressed',String(on));}}
+document.getElementById('dad').onclick=()=>select('Dad');
+document.getElementById('james').onclick=()=>select('James');
+window.addEventListener('pageshow',render);window.addEventListener('storage',render);render();
+function covered(side){let data=read(side+'OpeningProgressProfileV1_'+profile());if(!data&&side==='white'&&profile()==='Dad')data=read('whiteOpeningProgressV1');let n=Object.entries(data||{}).filter(([i,v])=>Number(i)>0&&Number(i)<=(side==='white'?43:44)&&v?.tries>0).length;return n+' / '+(side==='white'?43:44)}
+document.getElementById('progress').onclick=()=>{document.getElementById('progressHeading').textContent=profile()+' — Progress';document.getElementById('whiteProgress').textContent=covered('white');document.getElementById('blackProgress').textContent=covered('black');let m=read('checkmate_patterns_active_session_v1_'+profile());if(!m&&profile()==='Dad')m=read('checkmate_patterns_active_session_v1');document.getElementById('mateProgress').textContent=m?.queue?.length?new Set(m.completed||[]).size+' / '+m.queue.length:'Not started';document.getElementById('progressDialog').showModal()};
+document.getElementById('settings').onclick=()=>document.getElementById('settingsDialog').showModal();
+document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
+let installPrompt;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();installPrompt=e;document.getElementById('install').style.display='inline-flex'});
+document.getElementById('install').onclick=async()=>{if(!installPrompt)return;await installPrompt.prompt();await installPrompt.userChoice;installPrompt=null;document.getElementById('install').style.display='none'};
+window.addEventListener('appinstalled',()=>{document.getElementById('install').style.display='none'});
+</script>
+</body></html>
