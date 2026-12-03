@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#112524">
 <title>Chess Gym</title>
-<link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" href="./assets/icon-192.png">
-<link rel="apple-touch-icon" href="./assets/icon-192.png">
+<link rel="manifest" href="./manifest-v102.webmanifest">
+<link rel="icon" href="./assets/icon-192-v102.png">
+<link rel="apple-touch-icon" href="./assets/icon-192-v102.png">
 <script defer src="./gym.js"></script>
 <style>
 :root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#102423;color:#fff1d5;--muted:#b9c7c2;--edge:#42615a;--green:#195734}
@@ -39,7 +39,7 @@ dialog{background:#182e2b;color:#fff1d5;border:1px solid #56756b;border-radius:1
 <div class="tools"><button id="progress">▥ Progress</button><button id="settings">⚙ Settings</button></div>
 </main>
 <dialog class="dialog" id="progressDialog"><h2 id="progressHeading"></h2><div class="stat"><span>White repertoire covered</span><strong id="whiteProgress"></strong></div><div class="stat"><span>Black repertoire covered</span><strong id="blackProgress"></strong></div><div class="stat"><span>Current checkmate session</span><strong id="mateProgress"></strong></div><div class="dialog-actions"><button data-close>Close</button><a href="./openings.html">Open training</a></div></dialog>
-<dialog class="dialog" id="settingsDialog"><h2>Settings</h2><p>Opening progress and checkmate sessions are saved separately for Dad and James on this device.</p><p>To transfer existing opening progress or make a backup, use the original trainer’s backup and restore controls.</p><a href="./openings.html#gym-backup">Opening progress backup / restore</a><p id="offlineStatus" role="status"></p><div class="dialog-actions"><button id="install">Install Chess Gym</button><button data-close>Close</button></div><p style="font-size:12px;margin-bottom:0">Chess Gym v1.0</p></dialog>
+<dialog class="dialog" id="settingsDialog"><h2>Settings</h2><p>Opening progress and checkmate sessions are saved separately for Dad and James on this device.</p><p>To transfer existing opening progress or make a backup, use the original trainer’s backup and restore controls.</p><a href="./openings.html#gym-backup">Opening progress backup / restore</a><p id="offlineStatus" role="status"></p><div class="dialog-actions"><button id="install">Install Chess Gym</button><button data-close>Close</button></div><p style="font-size:12px;margin-bottom:0">Chess Gym v1.0.2</p></dialog>
 <script>
 const k='whiteOpeningActiveProfileV1';
 const get=(key)=>{try{return localStorage.getItem(key)}catch{return null}};

@@ -1,4 +1,4 @@
-# Chess Gym v1.0
+# Chess Gym v1.0.2
 Static, installable chess training app for GitHub Pages. No build step or backend.
 ## Upload
 1. Extract the ZIP. Upload the **contents** (index.html, openings.html, mates.html, assets/, etc.) to the root of a GitHub repository. Keep the filenames and assets directory intact.
@@ -15,3 +15,7 @@ Static, installable chess training app for GitHub Pages. No build step or backen
 
 ## Updating
 Keep the same repository and Pages address to retain progress. Replace only changed files, preserving filenames and local storage keys. Bump VERSION in sw.js whenever app files change (all core files are cached together). Commit and push; after the new service worker installs, close and reopen the installed app to load the update. No need to reinstall. Keep a copy of the previous release.
+
+## v1.0.2 icon refresh
+
+Copy all contents into the existing repository root, replacing existing files. Commit and push. The manifest ID, start URL, scope and local-storage keys are unchanged. Versioned icons and manifest bypass old cache entries; the old manifest URL is also updated for existing installations. Close and reopen while online; Android may refresh the launcher icon later. Keep your opening progress backup, and do not clear site data.
