@@ -1,4 +1,4 @@
-const VERSION='v1.0.0';
+const VERSION='v1.0.1';
 const PREFIX='chess-gym-'+self.registration.scope+'-';
 const CACHE=PREFIX+VERSION;
 const PATHS=['./','./index.html','./openings.html','./mates.html','./gym.js','./manifest.webmanifest','./assets/pawn-workout.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-512-maskable.png'];
