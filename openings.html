@@ -161,8 +161,14 @@ function displayAnnotations(){
  const visiblePly=historyViewPly===null?ply:historyViewPly;
  const visibleLastMove=historyViewPly===null?lastOpponentMove:(visiblePly>0 && (visiblePly-1)%2===(trainColor==='white'?1:0) ? chapters[idx].moves[visiblePly-1] : null);
  if(visibleLastMove)arrow(visibleLastMove.f,visibleLastMove.t,'#666a70',0.66,12);
- const chapterAnnotations=(trainColor==='white'?whiteAnnotations:blackAnnotations)[idx]||[];let annotations=chapterAnnotations[visiblePly-1];if((!annotations||!(annotations.a?.length||annotations.s?.length))&&visiblePly>1){const previous=chapterAnnotations[visiblePly-2];if(previous&&(previous.a?.length||previous.s?.length))annotations=previous;}
- if(annotations&&(!completed||continuationArrowsVisible)){for(const v of annotations.s||[]){if(!/^[GRBYO][a-h][1-8]$/.test(v))continue;const [x,y]=cellXY(coordSq(v.slice(1)));item('circle',{cx:x,cy:y,r:40,fill:colors[v[0]],'fill-opacity':0.24,stroke:colors[v[0]],'stroke-opacity':0.8,'stroke-width':6})}for(const v of annotations.a||[]){if(!/^[GRBYO][a-h][1-8][a-h][1-8]$/.test(v))continue;arrow(coordSq(v.slice(1,3)),coordSq(v.slice(3,5)),colors[v[0]],0.78,14)}}
+ const chapterAnnotations=(trainColor==='white'?whiteAnnotations:blackAnnotations)[idx]||[];
+ // The e5 study specifies annotations for exact positions. Do not carry them to a different position.
+ const exactStudy=chapters[idx].url?.startsWith('https://lichess.org/study/Qbui3BtE/')===true;
+ let annotations=chapterAnnotations[visiblePly-1];
+ if(!exactStudy&&(!annotations||!(annotations.a?.length||annotations.s?.length))&&visiblePly>1){const previous=chapterAnnotations[visiblePly-2];if(previous&&(previous.a?.length||previous.s?.length))annotations=previous;}
+ // Completion must not hide annotations when reviewing an earlier position.
+ const atFinalPosition=visiblePly===chapters[idx].moves.length;
+ if(annotations&&(!atFinalPosition||continuationArrowsVisible)){for(const v of annotations.s||[]){if(!/^[GRBYO][a-h][1-8]$/.test(v))continue;const [x,y]=cellXY(coordSq(v.slice(1)));item('circle',{cx:x,cy:y,r:40,fill:colors[v[0]],'fill-opacity':0.24,stroke:colors[v[0]],'stroke-opacity':0.8,'stroke-width':6})}for(const v of annotations.a||[]){if(!/^[GRBYO][a-h][1-8][a-h][1-8]$/.test(v))continue;arrow(coordSq(v.slice(1,3)),coordSq(v.slice(3,5)),colors[v[0]],0.78,14)}}
  $('board').appendChild(layer);
 }
 function paint(){const el=$('board');el.innerHTML='';
