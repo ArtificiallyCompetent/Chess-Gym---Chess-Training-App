@@ -1,4 +1,4 @@
-const VERSION='v1.0.5-rollback';
+const VERSION='v1.0.8-clean-controls';
 const PREFIX='chess-gym-'+self.registration.scope+'-';
 const CACHE=PREFIX+VERSION;
 const PATHS=['./','./index.html','./openings.html','./mates.html','./gym.js','./manifest.webmanifest','./manifest-v102.webmanifest','./assets/pawn-workout.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-512-maskable.png','./assets/icon-192-v102.png','./assets/icon-512-v102.png','./assets/icon-512-maskable-v102.png'];
