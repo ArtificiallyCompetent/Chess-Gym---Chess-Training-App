@@ -1,4 +1,4 @@
-const VERSION='v1.0.10-bishops-opening';
+const VERSION='v1.0.11-bishops-opening-revised';
 const PREFIX='chess-gym-'+self.registration.scope+'-';
 const CACHE=PREFIX+VERSION;
 const PATHS=['./','./index.html','./openings.html','./mates.html','./gym.js','./manifest.webmanifest','./manifest-v102.webmanifest','./assets/pawn-workout.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-512-maskable.png','./assets/icon-192-v102.png','./assets/icon-512-v102.png','./assets/icon-512-maskable-v102.png'];
