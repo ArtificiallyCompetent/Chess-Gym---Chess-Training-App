@@ -1,4 +1,4 @@
-const VERSION='v1.1.2-bank-aa77821187';
+const VERSION='v1.1.3-library-counter';
 const PREFIX='chess-gym-'+self.registration.scope+'-';
 const CACHE=PREFIX+VERSION;
 const PATHS=['./','./index.html','./openings.html','./mates.html','./tactics.html','./puzzle-bank.js','./gym.js','./manifest.webmanifest','./manifest-v102.webmanifest','./assets/pawn-workout.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-512-maskable.png','./assets/icon-192-v102.png','./assets/icon-512-v102.png','./assets/icon-512-maskable-v102.png'];
