@@ -1,0 +1,34 @@
+name: Build Puzzle Library
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download public Lichess puzzle export
+        run: |
+          if ! command -v zstd >/dev/null; then sudo apt-get update && sudo apt-get install -y zstd; fi
+          curl --fail --location --retry 3 --max-time 900 'https://database.lichess.org/lichess_db_puzzle.csv.zst' -o /tmp/lichess-puzzles.csv.zst
+      - name: Filter, validate, and build compact library
+        run: python3 tools/build-puzzle-bank.py /tmp/lichess-puzzles.csv.zst --output built-library
+      - name: Upload update files
+        uses: actions/upload-artifact@v4
+        with:
+          name: Chess-Gym-Puzzle-Library-Update
+          path: |
+            built-library/puzzle-bank.js
+            built-library/sw.js
+            built-library/Library-summary.txt
+          if-no-files-found: error
+          retention-days: 30
+      - name: Upload standalone trainer
+        uses: actions/upload-artifact@v4
+        with:
+          name: Puzzle-Rush-Expanded-Test
+          path: built-library/Puzzle_Rush_Expanded_Test.html
+          if-no-files-found: error
+          retention-days: 30
