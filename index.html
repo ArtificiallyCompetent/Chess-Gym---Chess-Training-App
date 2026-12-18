@@ -8,7 +8,7 @@
 <link rel="manifest" href="./manifest-v102.webmanifest">
 <link rel="icon" href="./assets/icon-192-v102.png">
 <link rel="apple-touch-icon" href="./assets/icon-192-v102.png">
-<script defer src="./gym.js"></script>
+<script defer src="./gym.js"></script><script src="./e5-progress.js"></script>
 <style>
 :root{color-scheme:dark;font-family:system-ui,-apple-system,sans-serif;background:#102423;color:#fff1d5;--muted:#b9c7c2;--edge:#42615a;--green:#195734}
 *{box-sizing:border-box}
@@ -19,7 +19,7 @@ header{text-align:center}h1{font-size:clamp(36px,10.5vw,51px);font-weight:950;le
 .profile{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px}.profile>span{white-space:nowrap;margin-right:2px}.profile button{flex:1;border-radius:999px;height:40px;background:#142927;border:1px solid #57726b;color:#f1f6f3;font-weight:750;font-size:15px}.profile button[aria-pressed=true]{background:#205d3b;border:2px solid #67ce89;color:#fff}
 .tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{min-height:clamp(75px,12dvh,104px);padding:12px 10px;border-radius:14px;display:flex;align-items:center;gap:9px;color:#fff1d5;text-decoration:none;border:1px solid #35724b;background:linear-gradient(145deg,#226743,#11432d);box-shadow:0 3px 9px #071a1544}
 .tile .piece{font-size:clamp(30px,9vw,42px);line-height:1;min-width:34px;text-align:center;font-family:Georgia,serif}.tile strong{font-size:clamp(16px,4.9vw,22px);line-height:1.1;display:block}.tile small{color:#dcdfd2;font-size:clamp(10px,3vw,12px);display:block;margin-top:5px;line-height:1.15}.tile.unavailable{background:linear-gradient(140deg,#394344,#2a3436);border-color:#526060;color:#abb8b6;box-shadow:none}.tile.unavailable small{color:#aab5b1;font-style:italic}
-.tools{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tools button,.dialog button,.dialog a{font:700 15px system-ui;border:1px solid #56756b;background:#213d39;color:#fff3d9;border-radius:11px;min-height:46px;padding:8px 12px;text-decoration:none;text-align:center;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}.tools button,.tools .utility,.dialog button,.dialog a{font:700 15px system-ui;border:1px solid #56756b;background:#213d39;color:#fff3d9;border-radius:11px;min-height:46px;padding:8px 12px;text-decoration:none;text-align:center;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px}
 button{cursor:pointer;font:inherit;color:inherit}button:focus-visible,a:focus-visible{outline:3px solid #a1eeb5;outline-offset:2px}
 dialog{background:#182e2b;color:#fff1d5;border:1px solid #56756b;border-radius:18px;width:min(90%,420px);padding:20px;max-height:90dvh;overflow:auto}dialog::backdrop{background:#0009}dialog h2{margin:0 0 12px}dialog p{color:#d3dfda;line-height:1.5}dialog .stat{background:#213e38;border:1px solid #406154;border-radius:12px;padding:12px;margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:6px}.dialog-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}#install{display:none}#offlineStatus{font-size:12px;color:#b9c7c2;margin:8px 0}
 @media(max-height:690px){main{gap:8px;justify-content:flex-start}.hero{height:clamp(125px,29dvh,210px)}.tile{min-height:72px;padding:8px}.tools button{min-height:40px}.profile button{height:34px}h1{font-size:36px}}
@@ -34,12 +34,12 @@ dialog{background:#182e2b;color:#fff1d5;border:1px solid #56756b;border-radius:1
 <a class="tile" href="./openings.html"><span class="piece" aria-hidden="true">♞</span><span><strong>Openings</strong><small>Repertoire trainer</small></span></a>
 <a class="tile" href="./mates.html"><span class="piece" aria-hidden="true">♛</span><span><strong>Mates</strong><small>Checkmate patterns</small></span></a>
 <a class="tile" href="./tactics.html"><span class="piece" aria-hidden="true">◎</span><span><strong>Tactics</strong><small>Puzzle Rush</small></span></a>
-<a class="tile" href="./analysis.html"><span class="piece" aria-hidden="true">♜</span><span><strong>Analysis</strong><small>Analyse &amp; play Stockfish</small></span></a>
+<div class="tile unavailable" aria-disabled="true"><span class="piece" aria-hidden="true">♜</span><span><strong>Endgames</strong><small>Coming soon</small></span></div>
 </nav>
-<div class="tools"><button id="progress">▥ Progress</button><button id="settings">⚙ Settings</button></div>
+<div class="tools"><a href="./analysis.html" class="utility">♜ Analysis</a><button id="progress">▥ Progress</button><button id="settings">⚙ Settings</button></div>
 </main>
 <dialog class="dialog" id="progressDialog"><h2 id="progressHeading"></h2><div class="stat"><span>White repertoire covered</span><strong id="whiteProgress"></strong></div><div class="stat"><span>Black repertoire covered</span><strong id="blackProgress"></strong></div><div class="stat"><span>Current checkmate session</span><strong id="mateProgress"></strong></div><div class="stat"><span>Puzzle Rush personal best</span><strong id="rushBest"></strong></div><div class="dialog-actions"><button data-close>Close</button><a href="./openings.html">Open training</a></div></dialog>
-<dialog class="dialog" id="settingsDialog"><h2>Settings</h2><p>Opening progress and checkmate sessions are saved separately for Dad and James on this device.</p><p>To transfer existing opening progress or make a backup, use the original trainer’s backup and restore controls.</p><a href="./openings.html#gym-backup">Opening progress backup / restore</a><p id="offlineStatus" role="status"></p><div class="dialog-actions"><button id="install">Install Chess Gym</button><button data-close>Close</button></div><p style="font-size:12px;margin-bottom:0">Chess Gym v1.4.0</p></dialog>
+<dialog class="dialog" id="settingsDialog"><h2>Settings</h2><p>Opening progress and checkmate sessions are saved separately for Dad and James on this device.</p><p>To transfer existing opening progress or make a backup, use the original trainer’s backup and restore controls.</p><a href="./openings.html#gym-backup">Opening progress backup / restore</a><p id="offlineStatus" role="status"></p><div class="dialog-actions"><button id="install">Install Chess Gym</button><button data-close>Close</button></div><p style="font-size:12px;margin-bottom:0">Chess Gym v1.5.0</p></dialog>
 <script>
 const k='whiteOpeningActiveProfileV1';
 const get=(key)=>{try{return localStorage.getItem(key)}catch{return null}};
@@ -50,7 +50,7 @@ function render(){for(const [id,name] of [['dad','Dad'],['james','James']]){cons
 document.getElementById('dad').onclick=()=>select('Dad');
 document.getElementById('james').onclick=()=>select('James');
 window.addEventListener('pageshow',render);window.addEventListener('storage',render);render();
-function covered(side){let data=read(side+'OpeningProgressProfileV1_'+profile());if(!data&&side==='white'&&profile()==='Dad')data=read('whiteOpeningProgressV1');let n=Object.entries(data||{}).filter(([i,v])=>Number(i)>0&&Number(i)<=(side==='white'?61:47)&&v?.tries>0).length;return n+' / '+(side==='white'?61:47)}
+function covered(side){let data;try{data=side==='white'?ChessGymE5Progress.read(profile()):read('blackOpeningProgressProfileV1_'+profile())}catch(e){return 'Unavailable'}let n=Object.entries(data||{}).filter(([i,v])=>Number(i)>0&&Number(i)<=(side==='white'?62:47)&&v?.tries>0).length;return n+' / '+(side==='white'?62:47)}
 document.getElementById('progress').onclick=()=>{document.getElementById('progressHeading').textContent=profile()+' — Progress';document.getElementById('whiteProgress').textContent=covered('white');document.getElementById('blackProgress').textContent=covered('black');let m=read('checkmate_patterns_active_session_v1_'+profile());if(!m&&profile()==='Dad')m=read('checkmate_patterns_active_session_v1');document.getElementById('mateProgress').textContent=m?.queue?.length?new Set(m.completed||[]).size+' / '+m.queue.length:'Not started';document.getElementById('rushBest').textContent=read('chessGymPuzzleRushBestV1_'+profile())||0;document.getElementById('progressDialog').showModal()};
 document.getElementById('settings').onclick=()=>document.getElementById('settingsDialog').showModal();
 document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>b.closest('dialog').close());
