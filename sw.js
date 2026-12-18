@@ -1,7 +1,7 @@
-const VERSION='v1.3.0-mates-audit';
+const VERSION='v1.4.0-analysis';
 const PREFIX='chess-gym-'+self.registration.scope+'-';
 const CACHE=PREFIX+VERSION;
-const PATHS=['./','./index.html','./openings.html','./mates.html','./tactics.html','./puzzle-bank.js','./gym.js','./engine/engine-client.js','./manifest.webmanifest','./manifest-v102.webmanifest','./assets/pawn-workout.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-512-maskable.png','./assets/icon-192-v102.png','./assets/icon-512-v102.png','./assets/icon-512-maskable-v102.png'];
+const PATHS=['./','./index.html','./openings.html','./mates.html','./tactics.html','./puzzle-bank.js','./gym.js','./engine/engine-client.js','./analysis.html','./analysis-rules.js','./analysis-pieces.js','./analysis-engine.js','./analysis.js','./manifest.webmanifest','./manifest-v102.webmanifest','./assets/pawn-workout.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-512-maskable.png','./assets/icon-192-v102.png','./assets/icon-512-v102.png','./assets/icon-512-maskable-v102.png'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(PATHS.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith(PREFIX)&&key!==CACHE)await caches.delete(key);await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{

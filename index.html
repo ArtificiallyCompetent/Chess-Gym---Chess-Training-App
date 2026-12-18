@@ -34,12 +34,12 @@ dialog{background:#182e2b;color:#fff1d5;border:1px solid #56756b;border-radius:1
 <a class="tile" href="./openings.html"><span class="piece" aria-hidden="true">♞</span><span><strong>Openings</strong><small>Repertoire trainer</small></span></a>
 <a class="tile" href="./mates.html"><span class="piece" aria-hidden="true">♛</span><span><strong>Mates</strong><small>Checkmate patterns</small></span></a>
 <a class="tile" href="./tactics.html"><span class="piece" aria-hidden="true">◎</span><span><strong>Tactics</strong><small>Puzzle Rush</small></span></a>
-<div class="tile unavailable" aria-disabled="true"><span class="piece" aria-hidden="true">♜</span><span><strong>Endgames</strong><small>Coming soon</small></span></div>
+<a class="tile" href="./analysis.html"><span class="piece" aria-hidden="true">♜</span><span><strong>Analysis</strong><small>Analyse &amp; play Stockfish</small></span></a>
 </nav>
 <div class="tools"><button id="progress">▥ Progress</button><button id="settings">⚙ Settings</button></div>
 </main>
 <dialog class="dialog" id="progressDialog"><h2 id="progressHeading"></h2><div class="stat"><span>White repertoire covered</span><strong id="whiteProgress"></strong></div><div class="stat"><span>Black repertoire covered</span><strong id="blackProgress"></strong></div><div class="stat"><span>Current checkmate session</span><strong id="mateProgress"></strong></div><div class="stat"><span>Puzzle Rush personal best</span><strong id="rushBest"></strong></div><div class="dialog-actions"><button data-close>Close</button><a href="./openings.html">Open training</a></div></dialog>
-<dialog class="dialog" id="settingsDialog"><h2>Settings</h2><p>Opening progress and checkmate sessions are saved separately for Dad and James on this device.</p><p>To transfer existing opening progress or make a backup, use the original trainer’s backup and restore controls.</p><a href="./openings.html#gym-backup">Opening progress backup / restore</a><p id="offlineStatus" role="status"></p><div class="dialog-actions"><button id="install">Install Chess Gym</button><button data-close>Close</button></div><p style="font-size:12px;margin-bottom:0">Chess Gym v1.1.2</p></dialog>
+<dialog class="dialog" id="settingsDialog"><h2>Settings</h2><p>Opening progress and checkmate sessions are saved separately for Dad and James on this device.</p><p>To transfer existing opening progress or make a backup, use the original trainer’s backup and restore controls.</p><a href="./openings.html#gym-backup">Opening progress backup / restore</a><p id="offlineStatus" role="status"></p><div class="dialog-actions"><button id="install">Install Chess Gym</button><button data-close>Close</button></div><p style="font-size:12px;margin-bottom:0">Chess Gym v1.4.0</p></dialog>
 <script>
 const k='whiteOpeningActiveProfileV1';
 const get=(key)=>{try{return localStorage.getItem(key)}catch{return null}};
