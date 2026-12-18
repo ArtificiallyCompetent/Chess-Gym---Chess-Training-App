@@ -1,0 +1,1475 @@
+[
+  {
+    "index": 1,
+    "level": 1,
+    "title": "Back-Rank Mate #1",
+    "url": "https://lichess.org/study/fE4k21MW/9rd7XwOw",
+    "fen": "6k1/4Rppp/8/8/8/8/5PPP/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "e7e8"
+    ],
+    "oldRootMoves": [
+      "e7e8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 22,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 2,
+    "level": 2,
+    "title": "Back-Rank Mate #2",
+    "url": "https://lichess.org/study/fE4k21MW/i3Z6Yb3p",
+    "fen": "2r1r1k1/5ppp/8/8/Q7/8/5PPP/4R1K1 w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "a4e8",
+      "e1e8"
+    ],
+    "oldRootMoves": [
+      "a4e8",
+      "e1e8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 138,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 3,
+    "level": 3,
+    "title": "Back-Rank Mate #3",
+    "url": "https://lichess.org/study/fE4k21MW/bR4NLfKV",
+    "fen": "8/1p6/kp6/1p6/8/8/5PPP/5RK1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "f1a1"
+    ],
+    "oldRootMoves": [
+      "f1a1"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 14,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 4,
+    "level": 4,
+    "title": "Back-Rank Mate #4",
+    "url": "https://lichess.org/study/fE4k21MW/EiaJcoV6",
+    "fen": "6k1/3qb1pp/4p3/ppp1P3/8/2PP1Q2/PP4PP/5RK1 w - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "f3f7"
+    ],
+    "oldRootMoves": [
+      "f3f7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 2553,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 5,
+    "level": 1,
+    "title": "Hook Mate #1",
+    "url": "https://lichess.org/study/fE4k21MW/BzTG7OaQ",
+    "fen": "R7/4kp2/5N2/4P3/8/8/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "a8e8"
+    ],
+    "oldRootMoves": [
+      "a8e8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 30,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 6,
+    "level": 2,
+    "title": "Hook Mate #2",
+    "url": "https://lichess.org/study/fE4k21MW/cUI6AYz4",
+    "fen": "5r1b/2R1R3/P4r2/2p2Nkp/2b3pN/6P1/4PP2/6K1 w - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "e7g7"
+    ],
+    "oldRootMoves": [
+      "e7g7"
+    ],
+    "removedBranches": 1,
+    "addedBranches": 0,
+    "calls": 2331,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 7,
+    "level": 3,
+    "title": "Hook Mate #3",
+    "url": "https://lichess.org/study/fE4k21MW/aBWil3J3",
+    "fen": "2b1Q3/1kp5/p1Nb4/3P4/1P5p/p6P/K3R1P1/5q2 w - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "e8c8"
+    ],
+    "oldRootMoves": [
+      "e8c8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 3049,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 8,
+    "level": 1,
+    "title": "Anastasia's Mate #1",
+    "url": "https://lichess.org/study/fE4k21MW/6HQvRyz0",
+    "fen": "5r2/1b2Nppk/8/2R5/8/8/5PPP/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "c5h5"
+    ],
+    "oldRootMoves": [
+      "c5h5"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 30,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 9,
+    "level": 2,
+    "title": "Anastasia's Mate #2",
+    "url": "https://lichess.org/study/fE4k21MW/XOkS95uk",
+    "fen": "5r1k/1b2Nppp/8/2R5/4Q3/8/5PPP/6K1 w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "e4h7"
+    ],
+    "oldRootMoves": [
+      "e4h7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 154,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 10,
+    "level": 3,
+    "title": "Anastasia's Mate #3",
+    "url": "https://lichess.org/study/fE4k21MW/Oky6VwLH",
+    "fen": "5rk1/1b3ppp/8/2RN4/8/8/2Q2PPP/6K1 w - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "d5e7"
+    ],
+    "oldRootMoves": [
+      "d5e7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 3003,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 11,
+    "level": 4,
+    "title": "Anastasia's Mate #4",
+    "url": "https://lichess.org/study/fE4k21MW/CvzYQtQ1",
+    "fen": "1r5k/6pp/2pr4/P1Q3bq/1P2Bn2/2P5/5PPP/R3NRK1 b - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "f4e2"
+    ],
+    "oldRootMoves": [
+      "f4e2"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 3834,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 12,
+    "level": 1,
+    "title": "Blind Swine Mate #1",
+    "url": "https://lichess.org/study/fE4k21MW/WjhSQVDH",
+    "fen": "5rk1/1R2R1pp/8/8/8/8/8/1K6 w - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "e7g7"
+    ],
+    "oldRootMoves": [
+      "e7g7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 1447,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 13,
+    "level": 2,
+    "title": "Blind Swine Mate #2",
+    "url": "https://lichess.org/study/fE4k21MW/iBm9kQPO",
+    "fen": "r4rk1/2R5/1n2N1pp/2Rp4/p2P4/P3P2P/qP3PPK/8 w - - 0 1",
+    "oldMate": 6,
+    "sourceMate": 6,
+    "mate": 6,
+    "rootMoves": [
+      "c7g7"
+    ],
+    "oldRootMoves": [
+      "c7g7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 11,
+    "calls": 4866507,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 14,
+    "level": 3,
+    "title": "Blind Swine Mate #3",
+    "url": "https://lichess.org/study/fE4k21MW/faSqpc3z",
+    "fen": "5rk1/1R1R1p1p/4N1p1/p7/5p2/1P4P1/r2nP1KP/8 w - - 0 1",
+    "oldMate": 5,
+    "sourceMate": 5,
+    "mate": 5,
+    "rootMoves": [
+      "d7f7"
+    ],
+    "oldRootMoves": [
+      "d7f7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 3,
+    "calls": 751558,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 15,
+    "level": 1,
+    "title": "Smothered Mate #1",
+    "url": "https://lichess.org/study/fE4k21MW/WV2JxGhI",
+    "fen": "6rk/6pp/8/6N1/8/8/8/7K w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "g5f7"
+    ],
+    "oldRootMoves": [
+      "g5f7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 11,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 16,
+    "level": 2,
+    "title": "Smothered Mate #2",
+    "url": "https://lichess.org/study/fE4k21MW/UtwzJ9i4",
+    "fen": "6rk/6pp/6q1/6N1/8/7Q/6PP/6K1 w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "h3h7"
+    ],
+    "oldRootMoves": [
+      "h3h7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 76,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 17,
+    "level": 3,
+    "title": "Smothered Mate #3",
+    "url": "https://lichess.org/study/fE4k21MW/jzl2Iph1",
+    "fen": "3r3k/1p1b1Qbp/1n2B1p1/p5N1/Pq6/8/1P4PP/R6K w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "f7g8"
+    ],
+    "oldRootMoves": [
+      "f7g8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 136,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 18,
+    "level": 4,
+    "title": "Smothered Mate #4",
+    "url": "https://lichess.org/study/fE4k21MW/JtUUH2sT",
+    "fen": "r1k4r/ppp1bq1p/2n1N3/6B1/3p2Q1/8/PPP2PPP/R5K1 w - - 0 1",
+    "oldMate": 6,
+    "sourceMate": 6,
+    "audit": "not completed",
+    "mate": null
+  },
+  {
+    "index": 19,
+    "level": 1,
+    "title": "Double Bishop Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/UZ1np9Is",
+    "fen": "7k/5B1p/8/8/8/8/8/5KB1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "g1d4"
+    ],
+    "oldRootMoves": [
+      "g1d4"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 22,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 20,
+    "level": 2,
+    "title": "Double Bishop Mate #2",
+    "url": "https://lichess.org/study/8yadFPpU/JGc9jW1b",
+    "fen": "r1bq3k/pp2R2p/3B2p1/2pBbp2/2Pp4/3P4/P1P3PP/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "d6e5"
+    ],
+    "oldRootMoves": [
+      "d6e5"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 32,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 21,
+    "level": 3,
+    "title": "Double Bishop Mate #3",
+    "url": "https://lichess.org/study/8yadFPpU/h7wbGw0s",
+    "fen": "r3k2r/pbpp1ppp/1p6/2bBPP2/8/1QPp1P1q/PP1P3P/RNBR3K b kq - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "h3f3"
+    ],
+    "oldRootMoves": [
+      "h3f3"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 138,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 22,
+    "level": 1,
+    "title": "Boden's Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/QM4bu546",
+    "fen": "2kr4/3p4/8/8/5B2/8/8/5BK1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "f1a6"
+    ],
+    "oldRootMoves": [
+      "f1a6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 24,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 23,
+    "level": 2,
+    "title": "Boden's Mate #2",
+    "url": "https://lichess.org/study/8yadFPpU/69N0EC11",
+    "fen": "2k1rb1r/ppp3pp/2n2q2/3B1b2/5P2/2P1BQ2/PP1N1P1P/2KR3R b - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "f6c3"
+    ],
+    "oldRootMoves": [
+      "f6c3"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 149,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 24,
+    "level": 3,
+    "title": "Boden's Mate #3",
+    "url": "https://lichess.org/study/8yadFPpU/1QlAUVRV",
+    "fen": "2kr1b1r/pp1npppp/2p1bn2/7q/5B2/2NB1Q1P/PPP1N1P1/2KR3R w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "f3c6"
+    ],
+    "oldRootMoves": [
+      "f3c6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 150,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 25,
+    "level": 1,
+    "title": "Balestra Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/XRgmISnM",
+    "fen": "5k2/8/6Q1/8/8/6B1/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "g3d6"
+    ],
+    "oldRootMoves": [
+      "g3d6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 36,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 26,
+    "level": 1,
+    "title": "Arabian Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/JmH1cznZ",
+    "fen": "7k/5R2/5N2/8/8/8/8/7K w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "f7h7"
+    ],
+    "oldRootMoves": [
+      "f7h7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 21,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 27,
+    "level": 2,
+    "title": "Arabian Mate #2",
+    "url": "https://lichess.org/study/8yadFPpU/APLob5jh",
+    "fen": "r4nk1/pp2r1p1/2p1P2p/3p1P1N/8/8/PPPK4/6RR w - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "h5f6"
+    ],
+    "oldRootMoves": [
+      "h5f6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 2057,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 28,
+    "level": 3,
+    "title": "Arabian Mate #3",
+    "url": "https://lichess.org/study/8yadFPpU/CKsYe1xR",
+    "fen": "3qrk2/p1r2pp1/1p2pb2/nP1bN2Q/3PN3/P6R/5PPP/R5K1 w - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "h5f7"
+    ],
+    "oldRootMoves": [
+      "h5f7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 4459,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 29,
+    "level": 1,
+    "title": "Corner Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/SFeb26xU",
+    "fen": "7k/7p/8/6N1/8/8/8/6RK w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "g5f7"
+    ],
+    "oldRootMoves": [
+      "g5f7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 19,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 30,
+    "level": 2,
+    "title": "Corner Mate #2",
+    "url": "https://lichess.org/study/8yadFPpU/ICdDOPWR",
+    "fen": "5rk1/3Q1p2/6p1/P5r1/R1q1n3/7B/7P/5R1K b - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "c4f1"
+    ],
+    "oldRootMoves": [
+      "c4f1"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 153,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 31,
+    "level": 1,
+    "title": "Morphy's Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/X6pXG1NK",
+    "fen": "7k/5p1p/8/8/7B/8/8/6RK w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "h4f6"
+    ],
+    "oldRootMoves": [
+      "h4f6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 24,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 32,
+    "level": 2,
+    "title": "Morphy's Mate #2",
+    "url": "https://lichess.org/study/8yadFPpU/D2gPUFyM",
+    "fen": "5rk1/p4p1p/1p1rpp2/3qB3/3PR3/7P/PP3PP1/6K1 w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "e4g4"
+    ],
+    "oldRootMoves": [
+      "e4g4"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 76,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 33,
+    "level": 3,
+    "title": "Morphy's Mate #3",
+    "url": "https://lichess.org/study/8yadFPpU/1BGkV2oq",
+    "fen": "2r2rk1/5ppp/pp6/2q5/2P2P2/3pP1RP/P5P1/B1R3K1 w - - 0 1",
+    "oldMate": 6,
+    "sourceMate": 6,
+    "mate": 6,
+    "rootMoves": [
+      "g3g7"
+    ],
+    "oldRootMoves": [
+      "g3g7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 2115628,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 34,
+    "level": 1,
+    "title": "Pillsbury's Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/nFpZYIhC",
+    "fen": "5rk1/5p1p/8/8/8/8/1B6/4K2R w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "h1g1"
+    ],
+    "oldRootMoves": [
+      "h1g1"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 24,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 35,
+    "level": 2,
+    "title": "Pillsbury's Mate #2",
+    "url": "https://lichess.org/study/8yadFPpU/XzIL7isq",
+    "fen": "2rqnrk1/pp3ppp/1b1p4/3p2Q1/2n1P3/3B1P2/PB2NP1P/R5RK w - - 0 1",
+    "oldMate": 5,
+    "sourceMate": 5,
+    "mate": 5,
+    "rootMoves": [
+      "g5g7"
+    ],
+    "oldRootMoves": [
+      "g5g7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 2368663,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 36,
+    "level": 1,
+    "title": "Damiano's Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/1BRP8nqF",
+    "fen": "5rk1/6p1/6P1/7Q/8/8/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "h5h7"
+    ],
+    "oldRootMoves": [
+      "h5h7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 23,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 37,
+    "level": 2,
+    "title": "Damiano's Mate #2",
+    "url": "https://lichess.org/study/8yadFPpU/OKzdXWrk",
+    "fen": "4rk2/1p1q1p2/3p1Bn1/p1pP1p2/P1P5/1PK3Q1/8/7R w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "h1h8"
+    ],
+    "oldRootMoves": [
+      "h1h8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 134,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 38,
+    "level": 3,
+    "title": "Damiano's Mate #3",
+    "url": "https://lichess.org/study/8yadFPpU/Ka5DqXAD",
+    "fen": "q1r4r/1b2kpp1/p3p3/P1b5/1pN1P3/3BBPp1/1P4P1/R3QRK1 b - - 0 1",
+    "oldMate": 5,
+    "sourceMate": 5,
+    "mate": 5,
+    "rootMoves": [
+      "h8h1"
+    ],
+    "oldRootMoves": [
+      "h8h1"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 825990,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 39,
+    "level": 1,
+    "title": "Lolli's Mate #1",
+    "url": "https://lichess.org/study/8yadFPpU/p1EQFuin",
+    "fen": "6k1/5p2/5PpQ/8/8/8/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "h6g7"
+    ],
+    "oldRootMoves": [
+      "h6g7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 22,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 40,
+    "level": 2,
+    "title": "Lolli's Mate #2",
+    "url": "https://lichess.org/study/8yadFPpU/SX9Q3kbZ",
+    "fen": "r4r2/1q3pkp/p1b1p1n1/1p4QP/4P3/1BP3P1/P4P2/R2R2K1 w - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "h5h6"
+    ],
+    "oldRootMoves": [
+      "h5h6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 5039,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 41,
+    "level": 3,
+    "title": "Lolli's Mate #3",
+    "url": "https://lichess.org/study/8yadFPpU/6RaFYVig",
+    "fen": "4r1qk/5p1p/pp2rPpR/2pbP1Q1/3pR3/2P5/P5PP/2B3K1 w - - 0 1",
+    "oldMate": 6,
+    "sourceMate": 6,
+    "mate": 6,
+    "rootMoves": [
+      "e4h4"
+    ],
+    "oldRootMoves": [
+      "e4h4"
+    ],
+    "removedBranches": 26,
+    "addedBranches": 28,
+    "calls": 6188639,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 42,
+    "level": 1,
+    "title": "Opera Mate #1",
+    "url": "https://lichess.org/study/PDkQDt6u/ygAaFQNc",
+    "fen": "4k3/5p2/8/6B1/8/8/8/3R2K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "d1d8"
+    ],
+    "oldRootMoves": [
+      "d1d8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 28,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 43,
+    "level": 2,
+    "title": "Opera Mate #2",
+    "url": "https://lichess.org/study/PDkQDt6u/YWsqVJDL",
+    "fen": "rn1r2k1/ppp2ppp/3q1n2/4b1B1/4P1b1/1BP1Q3/PP3PPP/RN2K1NR b KQ - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "d6d1"
+    ],
+    "oldRootMoves": [
+      "d6d1"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 155,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 44,
+    "level": 3,
+    "title": "Opera Mate #3",
+    "url": "https://lichess.org/study/PDkQDt6u/THKE1CGV",
+    "fen": "rn3rk1/p5pp/2p5/3Ppb2/2q5/1Q6/PPPB2PP/R3K1NR b KQ - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "c4f1"
+    ],
+    "oldRootMoves": [
+      "c4f1"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 3477,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 45,
+    "level": 1,
+    "title": "Anderssen's Mate #1",
+    "url": "https://lichess.org/study/PDkQDt6u/KZBNwdnP",
+    "fen": "6k1/6P1/5K1R/8/8/8/8/8 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "h6h8"
+    ],
+    "oldRootMoves": [
+      "h6h8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 16,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 46,
+    "level": 2,
+    "title": "Anderssen's Mate #2",
+    "url": "https://lichess.org/study/PDkQDt6u/mjgt4tfT",
+    "fen": "1k2r3/pP3pp1/8/3P1B1p/5q2/N1P2b2/PP3Pp1/R5K1 b - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "f4h4"
+    ],
+    "oldRootMoves": [
+      "f4h4"
+    ],
+    "removedBranches": 18,
+    "addedBranches": 25,
+    "calls": 5643,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 47,
+    "level": 3,
+    "title": "Anderssen's Mate #3",
+    "url": "https://lichess.org/study/PDkQDt6u/yaW2Jv12",
+    "fen": "2r1nrk1/p4p1p/1p2p1pQ/nPqbRN2/8/P2B4/1BP2PPP/3R2K1 w - - 0 1",
+    "oldMate": 4,
+    "sourceMate": 4,
+    "mate": 4,
+    "rootMoves": [
+      "f5e7"
+    ],
+    "oldRootMoves": [
+      "f5e7"
+    ],
+    "removedBranches": 11,
+    "addedBranches": 0,
+    "calls": 179054,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 48,
+    "level": 1,
+    "title": "Dovetail Mate #1",
+    "url": "https://lichess.org/study/PDkQDt6u/IB4Pmsm6",
+    "fen": "1r6/pk6/4Q3/3P4/8/8/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "e6c6"
+    ],
+    "oldRootMoves": [
+      "e6c6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 29,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 49,
+    "level": 2,
+    "title": "Dovetail Mate #2",
+    "url": "https://lichess.org/study/PDkQDt6u/gxmjAFU3",
+    "fen": "r1b1q1r1/ppp3kp/1bnp4/4p1B1/3PP3/2P2Q2/PP3PPP/RN3RK1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "f3f6"
+    ],
+    "oldRootMoves": [
+      "f3f6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 41,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 50,
+    "level": 3,
+    "title": "Dovetail Mate #3",
+    "url": "https://lichess.org/study/PDkQDt6u/OzAOZzTe",
+    "fen": "6k1/1p1b3p/2pp2p1/p7/2Pb2Pq/1P1PpK2/P1N3RP/1RQ5 b - - 0 1",
+    "oldMate": 4,
+    "sourceMate": 4,
+    "mate": 4,
+    "rootMoves": [
+      "d7g4"
+    ],
+    "oldRootMoves": [
+      "d7g4"
+    ],
+    "removedBranches": 5,
+    "addedBranches": 1,
+    "calls": 73150,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 51,
+    "level": 4,
+    "title": "Dovetail Mate #4",
+    "url": "https://lichess.org/study/PDkQDt6u/xTPNRilL",
+    "fen": "rR6/5k2/2p3q1/4Qpb1/2PB1Pb1/4P3/r5R1/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "e5e8"
+    ],
+    "oldRootMoves": [
+      "e5e8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 51,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 52,
+    "level": 1,
+    "title": "Cozio's Mate #1",
+    "url": "https://lichess.org/study/PDkQDt6u/ePgfuTan",
+    "fen": "8/8/1Q6/8/6pk/5q2/8/6K1 w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "b6h6"
+    ],
+    "oldRootMoves": [
+      "b6h6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 75,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 53,
+    "level": 1,
+    "title": "Swallow's Tail Mate #1",
+    "url": "https://lichess.org/study/PDkQDt6u/OugIRn4J",
+    "fen": "3r1r2/4k3/R7/3Q4/8/8/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "d5e6"
+    ],
+    "oldRootMoves": [
+      "d5e6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 46,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 54,
+    "level": 2,
+    "title": "Swallow's Tail Mate #2",
+    "url": "https://lichess.org/study/PDkQDt6u/Nm3PDybQ",
+    "fen": "8/8/2P5/3K1k2/2R3p1/2q5/8/8 b - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "c3e5"
+    ],
+    "oldRootMoves": [
+      "c3e5"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 27,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 55,
+    "level": 1,
+    "title": "Epaulette Mate #1",
+    "url": "https://lichess.org/study/PDkQDt6u/F0ghmuZq",
+    "fen": "3rkr2/8/5Q2/8/8/8/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "f6e6"
+    ],
+    "oldRootMoves": [
+      "f6e6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 32,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 56,
+    "level": 2,
+    "title": "Epaulette Mate #2",
+    "url": "https://lichess.org/study/PDkQDt6u/3VN6nGzy",
+    "fen": "1k1r4/pp1q1B1p/3bQp2/2p2r2/P6P/2BnP3/1P6/5RKR b - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "d8g8"
+    ],
+    "oldRootMoves": [
+      "d8g8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 199,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 57,
+    "level": 3,
+    "title": "Epaulette Mate #3",
+    "url": "https://lichess.org/study/PDkQDt6u/p5fh4OFe",
+    "fen": "5r2/pp3k2/5r2/q1p2Q2/3P4/6R1/PPP2PP1/1K6 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "f5d7"
+    ],
+    "oldRootMoves": [
+      "f5d7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 43,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 58,
+    "level": 1,
+    "title": "Pawn Mate #1",
+    "url": "https://lichess.org/study/PDkQDt6u/1hqMrfIx",
+    "fen": "8/7R/1pkp4/2p5/1PP5/8/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "b4b5"
+    ],
+    "oldRootMoves": [
+      "b4b5"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 23,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 59,
+    "level": 2,
+    "title": "Pawn Mate #2",
+    "url": "https://lichess.org/study/PDkQDt6u/YdrYt5v6",
+    "fen": "r1b3nr/ppp3qp/1bnpk3/4p1BQ/3PP3/2P5/PP3PPP/RN3RK1 w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "h5e8"
+    ],
+    "oldRootMoves": [
+      "h5e8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 212,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 60,
+    "level": 1,
+    "title": "Suffocation Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/qr2pOlrL",
+    "fen": "5rk1/5p1p/8/3N4/8/8/1B6/7K w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "d5e7"
+    ],
+    "oldRootMoves": [
+      "d5e7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 22,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 61,
+    "level": 2,
+    "title": "Suffocation Mate #2",
+    "url": "https://lichess.org/study/96Lij7wH/fkBWnQYv",
+    "fen": "r4k1r/1q3p1p/p1N2p2/1pp5/8/1PPP4/1P3PPP/R1B1R1K1 w - - 0 1",
+    "oldMate": 4,
+    "sourceMate": 4,
+    "mate": 4,
+    "rootMoves": [
+      "c1h6"
+    ],
+    "oldRootMoves": [
+      "c1h6"
+    ],
+    "removedBranches": 9,
+    "addedBranches": 15,
+    "calls": 59533,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 62,
+    "level": 1,
+    "title": "Greco's Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/tpAofLQr",
+    "fen": "7k/6p1/6Q1/8/8/1B6/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "g6h5"
+    ],
+    "oldRootMoves": [
+      "g6h5"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 37,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 63,
+    "level": 2,
+    "title": "Greco's Mate #2",
+    "url": "https://lichess.org/study/96Lij7wH/PlfyUKYK",
+    "fen": "r4r1k/ppn1NBpp/4b3/4P3/3p1R2/1P6/P1P3PP/R5K1 w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "e7g6"
+    ],
+    "oldRootMoves": [
+      "e7g6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 119,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 64,
+    "level": 3,
+    "title": "Greco's Mate #3",
+    "url": "https://lichess.org/study/96Lij7wH/Qv7dQ2Nd",
+    "fen": "r2q1rk1/pbp3pp/1p1b4/3N1p2/2B5/P3PPn1/1P3P1P/2RQK2R w K - 0 1",
+    "oldMate": 4,
+    "sourceMate": 4,
+    "mate": 4,
+    "rootMoves": [
+      "d5e7"
+    ],
+    "oldRootMoves": [
+      "d5e7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 63451,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 65,
+    "level": 1,
+    "title": "Max Lange's Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/awTDCajJ",
+    "fen": "2Q5/5Bpk/7p/8/8/8/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "c8g8"
+    ],
+    "oldRootMoves": [
+      "c8g8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 37,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 66,
+    "level": 2,
+    "title": "Max Lange's Mate #2",
+    "url": "https://lichess.org/study/96Lij7wH/7TeHHvJd",
+    "fen": "r3k3/ppp2pp1/8/2bpP2P/4q3/1B1p1Q2/PPPP2P1/RNB4K b q - 0 1",
+    "oldMate": 5,
+    "sourceMate": 5,
+    "mate": 5,
+    "rootMoves": [
+      "e4h4"
+    ],
+    "oldRootMoves": [
+      "e4h4"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 887602,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 67,
+    "level": 1,
+    "title": "Blackburne's Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/iNae4wci",
+    "fen": "5rk1/7p/8/6N1/8/8/1BB5/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "c2h7"
+    ],
+    "oldRootMoves": [
+      "c2h7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 29,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 68,
+    "level": 1,
+    "title": "R\u00e9ti's Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/NwYqcfEK",
+    "fen": "1nb5/1pk5/2p5/8/7B/8/8/3R3K w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "h4d8"
+    ],
+    "oldRootMoves": [
+      "h4d8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 25,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 69,
+    "level": 1,
+    "title": "L\u00e9gal's Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/AK0BVMvm",
+    "fen": "3q1b2/4kB2/3p4/4N3/8/2N5/8/6K1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "c3d5"
+    ],
+    "oldRootMoves": [
+      "c3d5"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 31,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 70,
+    "level": 1,
+    "title": "Kill Box Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/tLcHpjXr",
+    "fen": "2kr4/8/1Q6/8/8/8/5PPP/3R1RK1 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "d1d8"
+    ],
+    "oldRootMoves": [
+      "d1d8"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 42,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 71,
+    "level": 1,
+    "title": "Triangle Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/Vbpmd4lf",
+    "fen": "8/3p4/3k4/2R4Q/8/4K3/8/8 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "h5e5"
+    ],
+    "oldRootMoves": [
+      "h5e5"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 41,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 72,
+    "level": 1,
+    "title": "Vukovic Mate #1",
+    "url": "https://lichess.org/study/96Lij7wH/0JTf6FMY",
+    "fen": "4k3/R7/4N3/3r4/8/B7/4K3/8 w - - 0 1",
+    "oldMate": 1,
+    "sourceMate": 1,
+    "mate": 1,
+    "rootMoves": [
+      "a7e7"
+    ],
+    "oldRootMoves": [
+      "a7e7"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 33,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 73,
+    "level": 2,
+    "title": "Vukovic Mate #2",
+    "url": "https://lichess.org/study/96Lij7wH/Rvbocqh6",
+    "fen": "R7/8/8/7p/6n1/6k1/3r4/5K2 b - - 0 1",
+    "oldMate": 3,
+    "sourceMate": 3,
+    "mate": 3,
+    "rootMoves": [
+      "g4h2"
+    ],
+    "oldRootMoves": [
+      "g4h2"
+    ],
+    "removedBranches": 1,
+    "addedBranches": 0,
+    "calls": 1335,
+    "audit": "exhaustive"
+  },
+  {
+    "index": 74,
+    "level": 3,
+    "title": "Vukovic Mate #3",
+    "url": "https://lichess.org/study/96Lij7wH/TsCe5XET",
+    "fen": "2r5/8/8/5K1k/4N1R1/7P/8/8 w - - 0 1",
+    "oldMate": 2,
+    "sourceMate": 2,
+    "mate": 2,
+    "rootMoves": [
+      "e4f6"
+    ],
+    "oldRootMoves": [
+      "e4f6"
+    ],
+    "removedBranches": 0,
+    "addedBranches": 0,
+    "calls": 80,
+    "audit": "exhaustive"
+  }
+]

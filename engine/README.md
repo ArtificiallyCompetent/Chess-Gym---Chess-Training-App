@@ -1,0 +1,5 @@
+# Optional Stockfish engine
+
+The browser client targets the unmodified Stockfish.js 18.0.0 lite single-thread build (GPLv3). Copyright Stockfish developers and Stockfish.js contributors. Upstream release with binaries, checksums, corresponding source and build details: https://github.com/nmrugg/stockfish.js/releases/tag/v18.0.0 ; source: https://github.com/nmrugg/stockfish.js/tree/v18.0.0 . See COPYING.txt. Upstream engine downloads are not included in this ZIP because the development environment could not fetch them.
+
+Install with `python3 tools/install-stockfish.py` or run the **Install Stockfish Lite** GitHub Actions workflow and download the engine files artifact. Keep the loader and WASM together under `engine/`, on the same origin. The engine is optional; the exact mate trees do not depend on it. First use requires an HTTPS/localhost web server and a browser with supported WebAssembly. Once fetched the service worker caches engine assets. Do not overwrite personal progress or unrelated modules. The engine check reports a bounded-time evaluation from the side to move, not a proof of optimal mate.

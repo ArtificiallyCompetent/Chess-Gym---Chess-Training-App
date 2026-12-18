@@ -37,3 +37,6 @@ Adds tactics.html and activates the Tactics tile. Puzzle library from the Liches
 
 ## v1.1.2 — Puzzle feedback sounds
 Clean Ding for accepted moves (including completion), Wooden Tick for wrong legal attempts, in rush and retry modes. Audio is embedded and works offline. A sound toggle remembers each player’s preference; audio playback failure does not affect scoring. If you already installed an expanded puzzle bank, keep your existing puzzle-bank.js instead of replacing it with the starter placeholder in this ZIP.
+
+## v1.3.0 — Mate audit candidate
+This update is based on the full expanded app snapshot, not the old starter puzzle bank. Copy the updated files into the existing repository root without clearing browser data. Mate audit coverage and limitations are documented in DEVELOPMENT.md. For optional Stockfish, run Actions → Install Stockfish Lite → Run workflow; extract the resulting `Chess-Gym-Stockfish-engine` artifact into `engine/` (the JS and WASM must be alongside `engine-client.js`), commit and push. Alternatively run `python3 tools/install-stockfish.py` locally and commit the resulting files. This ZIP does not itself contain the Stockfish binaries. Normal mate drills do not require the engine.
