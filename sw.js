@@ -1,4 +1,4 @@
-const VERSION='v1.5.0-e5-families';
+const VERSION='v1.5.1-piece-reselection';
 const PREFIX='chess-gym-'+self.registration.scope+'-';
 const CACHE=PREFIX+VERSION;
 const PATHS=['./','./index.html','./openings.html','./mates.html','./tactics.html','./puzzle-bank.js','./gym.js','./e5-progress.js','./engine/engine-client.js','./analysis.html','./analysis-rules.js','./analysis-pieces.js','./analysis-engine.js','./analysis.js','./manifest.webmanifest','./manifest-v102.webmanifest','./assets/pawn-workout.webp','./assets/icon-192.png','./assets/icon-512.png','./assets/icon-512-maskable.png','./assets/icon-192-v102.png','./assets/icon-512-v102.png','./assets/icon-512-maskable-v102.png'];
